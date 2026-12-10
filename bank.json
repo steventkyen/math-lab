@@ -1,0 +1,1008 @@
+{
+  "schema_version": 1,
+  "title": "Grade 7 • Proportional Relationships and Percentages",
+  "alignment_note": "Original practice aligned by topic to Amplify Desmos Math Grade 7 Unit 4; not affiliated with or copied from Amplify or IXL.",
+  "source_outline_url": "https://amplify.com/wp-content/uploads/2025/09/ADM-7-4-caregiver-unit-overview-1E.pdf",
+  "questions": [
+    {
+      "id": "ADM7U4-001",
+      "topic": "Part as a percent",
+      "difficulty": "easy",
+      "prompt": "9 of 24 tiles are blue. What percent are blue?",
+      "answer": 37.5,
+      "display_answer": "37.5 %",
+      "unit": "%",
+      "explanation": "Divide 9 by 24, then multiply by 100: 37.5%."
+    },
+    {
+      "id": "ADM7U4-002",
+      "topic": "Part as a percent",
+      "difficulty": "easy",
+      "prompt": "7 of 20 markers are blue. What percent are blue?",
+      "answer": 35.0,
+      "display_answer": "35 %",
+      "unit": "%",
+      "explanation": "Divide 7 by 20, then multiply by 100: 35%."
+    },
+    {
+      "id": "ADM7U4-003",
+      "topic": "Part as a percent",
+      "difficulty": "easy",
+      "prompt": "18 of 40 seeds are blue. What percent are blue?",
+      "answer": 45.0,
+      "display_answer": "45 %",
+      "unit": "%",
+      "explanation": "Divide 18 by 40, then multiply by 100: 45%."
+    },
+    {
+      "id": "ADM7U4-004",
+      "topic": "Part as a percent",
+      "difficulty": "easy",
+      "prompt": "15 of 60 cards are blue. What percent are blue?",
+      "answer": 25.0,
+      "display_answer": "25 %",
+      "unit": "%",
+      "explanation": "Divide 15 by 60, then multiply by 100: 25%."
+    },
+    {
+      "id": "ADM7U4-005",
+      "topic": "Part as a percent",
+      "difficulty": "easy",
+      "prompt": "11 of 25 beads are blue. What percent are blue?",
+      "answer": 44.0,
+      "display_answer": "44 %",
+      "unit": "%",
+      "explanation": "Divide 11 by 25, then multiply by 100: 44%."
+    },
+    {
+      "id": "ADM7U4-006",
+      "topic": "Part as a percent",
+      "difficulty": "easy",
+      "prompt": "21 of 28 squares are blue. What percent are blue?",
+      "answer": 75.0,
+      "display_answer": "75 %",
+      "unit": "%",
+      "explanation": "Divide 21 by 28, then multiply by 100: 75%."
+    },
+    {
+      "id": "ADM7U4-007",
+      "topic": "Part as a percent",
+      "difficulty": "easy",
+      "prompt": "13 of 50 stickers are blue. What percent are blue?",
+      "answer": 26.0,
+      "display_answer": "26 %",
+      "unit": "%",
+      "explanation": "Divide 13 by 50, then multiply by 100: 26%."
+    },
+    {
+      "id": "ADM7U4-008",
+      "topic": "Part as a percent",
+      "difficulty": "easy",
+      "prompt": "27 of 36 flags are blue. What percent are blue?",
+      "answer": 75.0,
+      "display_answer": "75 %",
+      "unit": "%",
+      "explanation": "Divide 27 by 36, then multiply by 100: 75%."
+    },
+    {
+      "id": "ADM7U4-009",
+      "topic": "Part as a percent",
+      "difficulty": "easy",
+      "prompt": "6 of 16 buttons are blue. What percent are blue?",
+      "answer": 37.5,
+      "display_answer": "37.5 %",
+      "unit": "%",
+      "explanation": "Divide 6 by 16, then multiply by 100: 37.5%."
+    },
+    {
+      "id": "ADM7U4-010",
+      "topic": "Part as a percent",
+      "difficulty": "easy",
+      "prompt": "17 of 40 blocks are blue. What percent are blue?",
+      "answer": 42.5,
+      "display_answer": "42.5 %",
+      "unit": "%",
+      "explanation": "Divide 17 by 40, then multiply by 100: 42.5%."
+    },
+    {
+      "id": "ADM7U4-011",
+      "topic": "Find a percent of a quantity",
+      "difficulty": "easy",
+      "prompt": "What is 15% of 80 pages?",
+      "answer": 12.0,
+      "display_answer": "12 pages",
+      "unit": "pages",
+      "explanation": "15% = 0.15. Multiply by 80 to get 12 pages."
+    },
+    {
+      "id": "ADM7U4-012",
+      "topic": "Find a percent of a quantity",
+      "difficulty": "easy",
+      "prompt": "What is 35% of 60 marbles?",
+      "answer": 21.0,
+      "display_answer": "21 marbles",
+      "unit": "marbles",
+      "explanation": "35% = 0.35. Multiply by 60 to get 21 marbles."
+    },
+    {
+      "id": "ADM7U4-013",
+      "topic": "Find a percent of a quantity",
+      "difficulty": "easy",
+      "prompt": "What is 12% of 150 students?",
+      "answer": 18.0,
+      "display_answer": "18 students",
+      "unit": "students",
+      "explanation": "12% = 0.12. Multiply by 150 to get 18 students."
+    },
+    {
+      "id": "ADM7U4-014",
+      "topic": "Find a percent of a quantity",
+      "difficulty": "easy",
+      "prompt": "What is 45% of 120 tickets?",
+      "answer": 54.0,
+      "display_answer": "54 tickets",
+      "unit": "tickets",
+      "explanation": "45% = 0.45. Multiply by 120 to get 54 tickets."
+    },
+    {
+      "id": "ADM7U4-015",
+      "topic": "Find a percent of a quantity",
+      "difficulty": "easy",
+      "prompt": "What is 7% of 200 plants?",
+      "answer": 14.0,
+      "display_answer": "14 plants",
+      "unit": "plants",
+      "explanation": "7% = 0.07. Multiply by 200 to get 14 plants."
+    },
+    {
+      "id": "ADM7U4-016",
+      "topic": "Find a percent of a quantity",
+      "difficulty": "easy",
+      "prompt": "What is 62.5% of 64 squares?",
+      "answer": 40.0,
+      "display_answer": "40 squares",
+      "unit": "squares",
+      "explanation": "62.5% = 0.62. Multiply by 64 to get 40 squares."
+    },
+    {
+      "id": "ADM7U4-017",
+      "topic": "Find a percent of a quantity",
+      "difficulty": "easy",
+      "prompt": "What is 18% of 250 buttons?",
+      "answer": 45.0,
+      "display_answer": "45 buttons",
+      "unit": "buttons",
+      "explanation": "18% = 0.18. Multiply by 250 to get 45 buttons."
+    },
+    {
+      "id": "ADM7U4-018",
+      "topic": "Find a percent of a quantity",
+      "difficulty": "easy",
+      "prompt": "What is 75% of 48 photos?",
+      "answer": 36.0,
+      "display_answer": "36 photos",
+      "unit": "photos",
+      "explanation": "75% = 0.75. Multiply by 48 to get 36 photos."
+    },
+    {
+      "id": "ADM7U4-019",
+      "topic": "Find a percent of a quantity",
+      "difficulty": "easy",
+      "prompt": "What is 2.5% of 400 cards?",
+      "answer": 10.0,
+      "display_answer": "10 cards",
+      "unit": "cards",
+      "explanation": "2.5% = 0.02. Multiply by 400 to get 10 cards."
+    },
+    {
+      "id": "ADM7U4-020",
+      "topic": "Find a percent of a quantity",
+      "difficulty": "easy",
+      "prompt": "What is 125% of 32 points?",
+      "answer": 40.0,
+      "display_answer": "40 points",
+      "unit": "points",
+      "explanation": "125% = 1.25. Multiply by 32 to get 40 points."
+    },
+    {
+      "id": "ADM7U4-021",
+      "topic": "Percent increase",
+      "difficulty": "medium",
+      "prompt": "A group counted 80 plants. The count increased by 25%. What is the new count?",
+      "answer": 100.0,
+      "display_answer": "100 plants",
+      "unit": "plants",
+      "explanation": "Multiply the starting count by 1.25: 80 × 1.25 = 100 plants."
+    },
+    {
+      "id": "ADM7U4-022",
+      "topic": "Percent increase",
+      "difficulty": "medium",
+      "prompt": "A group counted 64 volunteers. The count increased by 50%. What is the new count?",
+      "answer": 96.0,
+      "display_answer": "96 volunteers",
+      "unit": "volunteers",
+      "explanation": "Multiply the starting count by 1.5: 64 × 1.5 = 96 volunteers."
+    },
+    {
+      "id": "ADM7U4-023",
+      "topic": "Percent increase",
+      "difficulty": "medium",
+      "prompt": "A group counted 120 tickets. The count increased by 15%. What is the new count?",
+      "answer": 138.0,
+      "display_answer": "138 tickets",
+      "unit": "tickets",
+      "explanation": "Multiply the starting count by 1.15: 120 × 1.15 = 138 tickets."
+    },
+    {
+      "id": "ADM7U4-024",
+      "topic": "Percent increase",
+      "difficulty": "medium",
+      "prompt": "A group counted 250 messages. The count increased by 8%. What is the new count?",
+      "answer": 270.0,
+      "display_answer": "270 messages",
+      "unit": "messages",
+      "explanation": "Multiply the starting count by 1.08: 250 × 1.08 = 270 messages."
+    },
+    {
+      "id": "ADM7U4-025",
+      "topic": "Percent increase",
+      "difficulty": "medium",
+      "prompt": "A group counted 36 pages. The count increased by 75%. What is the new count?",
+      "answer": 63.0,
+      "display_answer": "63 pages",
+      "unit": "pages",
+      "explanation": "Multiply the starting count by 1.75: 36 × 1.75 = 63 pages."
+    },
+    {
+      "id": "ADM7U4-026",
+      "topic": "Percent increase",
+      "difficulty": "medium",
+      "prompt": "A group counted 150 points. The count increased by 20%. What is the new count?",
+      "answer": 180.0,
+      "display_answer": "180 points",
+      "unit": "points",
+      "explanation": "Multiply the starting count by 1.2: 150 × 1.2 = 180 points."
+    },
+    {
+      "id": "ADM7U4-027",
+      "topic": "Percent increase",
+      "difficulty": "medium",
+      "prompt": "A group counted 90 stickers. The count increased by 40%. What is the new count?",
+      "answer": 126.0,
+      "display_answer": "126 stickers",
+      "unit": "stickers",
+      "explanation": "Multiply the starting count by 1.4: 90 × 1.4 = 126 stickers."
+    },
+    {
+      "id": "ADM7U4-028",
+      "topic": "Percent increase",
+      "difficulty": "medium",
+      "prompt": "A group counted 200 chairs. The count increased by 12%. What is the new count?",
+      "answer": 224.0,
+      "display_answer": "224 chairs",
+      "unit": "chairs",
+      "explanation": "Multiply the starting count by 1.12: 200 × 1.12 = 224 chairs."
+    },
+    {
+      "id": "ADM7U4-029",
+      "topic": "Percent increase",
+      "difficulty": "medium",
+      "prompt": "A group counted 48 minutes. The count increased by 25%. What is the new count?",
+      "answer": 60.0,
+      "display_answer": "60 minutes",
+      "unit": "minutes",
+      "explanation": "Multiply the starting count by 1.25: 48 × 1.25 = 60 minutes."
+    },
+    {
+      "id": "ADM7U4-030",
+      "topic": "Percent increase",
+      "difficulty": "medium",
+      "prompt": "A group counted 160 visitors. The count increased by 35%. What is the new count?",
+      "answer": 216.0,
+      "display_answer": "216 visitors",
+      "unit": "visitors",
+      "explanation": "Multiply the starting count by 1.35: 160 × 1.35 = 216 visitors."
+    },
+    {
+      "id": "ADM7U4-031",
+      "topic": "Percent decrease",
+      "difficulty": "medium",
+      "prompt": "A starting amount of 80 pages decreases by 25%. What is the final amount?",
+      "answer": 60.0,
+      "display_answer": "60 pages",
+      "unit": "pages",
+      "explanation": "The final amount is 75% of the start: 80 × 0.75 = 60 pages."
+    },
+    {
+      "id": "ADM7U4-032",
+      "topic": "Percent decrease",
+      "difficulty": "medium",
+      "prompt": "A starting amount of 200 tickets decreases by 15%. What is the final amount?",
+      "answer": 170.0,
+      "display_answer": "170 tickets",
+      "unit": "tickets",
+      "explanation": "The final amount is 85% of the start: 200 × 0.85 = 170 tickets."
+    },
+    {
+      "id": "ADM7U4-033",
+      "topic": "Percent decrease",
+      "difficulty": "medium",
+      "prompt": "A starting amount of 120 photos decreases by 40%. What is the final amount?",
+      "answer": 72.0,
+      "display_answer": "72 photos",
+      "unit": "photos",
+      "explanation": "The final amount is 60% of the start: 120 × 0.6 = 72 photos."
+    },
+    {
+      "id": "ADM7U4-034",
+      "topic": "Percent decrease",
+      "difficulty": "medium",
+      "prompt": "A starting amount of 75 minutes decreases by 20%. What is the final amount?",
+      "answer": 60.0,
+      "display_answer": "60 minutes",
+      "unit": "minutes",
+      "explanation": "The final amount is 80% of the start: 75 × 0.8 = 60 minutes."
+    },
+    {
+      "id": "ADM7U4-035",
+      "topic": "Percent decrease",
+      "difficulty": "medium",
+      "prompt": "A starting amount of 160 kilometers decreases by 12.5%. What is the final amount?",
+      "answer": 140.0,
+      "display_answer": "140 kilometers",
+      "unit": "kilometers",
+      "explanation": "The final amount is 87.5% of the start: 160 × 0.88 = 140 kilometers."
+    },
+    {
+      "id": "ADM7U4-036",
+      "topic": "Percent decrease",
+      "difficulty": "medium",
+      "prompt": "A starting amount of 90 points decreases by 30%. What is the final amount?",
+      "answer": 63.0,
+      "display_answer": "63 points",
+      "unit": "points",
+      "explanation": "The final amount is 70% of the start: 90 × 0.7 = 63 points."
+    },
+    {
+      "id": "ADM7U4-037",
+      "topic": "Percent decrease",
+      "difficulty": "medium",
+      "prompt": "A starting amount of 48 plants decreases by 50%. What is the final amount?",
+      "answer": 24.0,
+      "display_answer": "24 plants",
+      "unit": "plants",
+      "explanation": "The final amount is 50% of the start: 48 × 0.5 = 24 plants."
+    },
+    {
+      "id": "ADM7U4-038",
+      "topic": "Percent decrease",
+      "difficulty": "medium",
+      "prompt": "A starting amount of 250 visitors decreases by 18%. What is the final amount?",
+      "answer": 205.0,
+      "display_answer": "205 visitors",
+      "unit": "visitors",
+      "explanation": "The final amount is 82% of the start: 250 × 0.82 = 205 visitors."
+    },
+    {
+      "id": "ADM7U4-039",
+      "topic": "Percent decrease",
+      "difficulty": "medium",
+      "prompt": "A starting amount of 64 squares decreases by 25%. What is the final amount?",
+      "answer": 48.0,
+      "display_answer": "48 squares",
+      "unit": "squares",
+      "explanation": "The final amount is 75% of the start: 64 × 0.75 = 48 squares."
+    },
+    {
+      "id": "ADM7U4-040",
+      "topic": "Percent decrease",
+      "difficulty": "medium",
+      "prompt": "A starting amount of 300 stickers decreases by 5%. What is the final amount?",
+      "answer": 285.0,
+      "display_answer": "285 stickers",
+      "unit": "stickers",
+      "explanation": "The final amount is 95% of the start: 300 × 0.95 = 285 stickers."
+    },
+    {
+      "id": "ADM7U4-041",
+      "topic": "Percent change equation",
+      "difficulty": "medium",
+      "prompt": "Let x be 40 liters. A new quantity y is 25% greater than x. What is y?",
+      "answer": 50.0,
+      "display_answer": "50 liters",
+      "unit": "liters",
+      "explanation": "Model the change with y = (1 + 0.25)x. Then y = 1.25 × 40 = 50."
+    },
+    {
+      "id": "ADM7U4-042",
+      "topic": "Percent change equation",
+      "difficulty": "medium",
+      "prompt": "Let x be 60 miles. A new quantity y is 10% greater than x. What is y?",
+      "answer": 66.0,
+      "display_answer": "66 miles",
+      "unit": "miles",
+      "explanation": "Model the change with y = (1 + 0.1)x. Then y = 1.1 × 60 = 66."
+    },
+    {
+      "id": "ADM7U4-043",
+      "topic": "Percent change equation",
+      "difficulty": "medium",
+      "prompt": "Let x be 80 dollars. A new quantity y is 15% greater than x. What is y?",
+      "answer": 92.0,
+      "display_answer": "92 dollars",
+      "unit": "dollars",
+      "explanation": "Model the change with y = (1 + 0.15)x. Then y = 1.15 × 80 = 92."
+    },
+    {
+      "id": "ADM7U4-044",
+      "topic": "Percent change equation",
+      "difficulty": "medium",
+      "prompt": "Let x be 24 points. A new quantity y is 50% greater than x. What is y?",
+      "answer": 36.0,
+      "display_answer": "36 points",
+      "unit": "points",
+      "explanation": "Model the change with y = (1 + 0.5)x. Then y = 1.5 × 24 = 36."
+    },
+    {
+      "id": "ADM7U4-045",
+      "topic": "Percent change equation",
+      "difficulty": "medium",
+      "prompt": "Let x be 120 meters. A new quantity y is 5% greater than x. What is y?",
+      "answer": 126.0,
+      "display_answer": "126 meters",
+      "unit": "meters",
+      "explanation": "Model the change with y = (1 + 0.05)x. Then y = 1.05 × 120 = 126."
+    },
+    {
+      "id": "ADM7U4-046",
+      "topic": "Fractional proportional quantities",
+      "difficulty": "hard",
+      "prompt": "A recipe uses 3/4 cup of sugar for 6 servings. How many cups are needed for 10 servings?",
+      "answer": 1.25,
+      "display_answer": "1.25 cups",
+      "unit": "cups",
+      "explanation": "Divide 3/4 cup by 6 to get the amount per serving; multiply by 10 to get 1.25 cups."
+    },
+    {
+      "id": "ADM7U4-047",
+      "topic": "Fractional proportional quantities",
+      "difficulty": "hard",
+      "prompt": "A recipe uses 1/2 cup of oil for 4 servings. How many cups are needed for 12 servings?",
+      "answer": 1.5,
+      "display_answer": "1.5 cups",
+      "unit": "cups",
+      "explanation": "Divide 1/2 cup by 4 to get the amount per serving; multiply by 12 to get 1.5 cups."
+    },
+    {
+      "id": "ADM7U4-048",
+      "topic": "Fractional proportional quantities",
+      "difficulty": "hard",
+      "prompt": "A recipe uses 5/4 cup of flour for 5 servings. How many cups are needed for 8 servings?",
+      "answer": 2.0,
+      "display_answer": "2 cups",
+      "unit": "cups",
+      "explanation": "Divide 5/4 cup by 5 to get the amount per serving; multiply by 8 to get 2 cups."
+    },
+    {
+      "id": "ADM7U4-049",
+      "topic": "Fractional proportional quantities",
+      "difficulty": "hard",
+      "prompt": "A recipe uses 3/2 cup of oats for 8 servings. How many cups are needed for 12 servings?",
+      "answer": 2.25,
+      "display_answer": "2.25 cups",
+      "unit": "cups",
+      "explanation": "Divide 3/2 cup by 8 to get the amount per serving; multiply by 12 to get 2.25 cups."
+    },
+    {
+      "id": "ADM7U4-050",
+      "topic": "Fractional proportional quantities",
+      "difficulty": "hard",
+      "prompt": "A recipe uses 7/4 cup of yogurt for 7 servings. How many cups are needed for 10 servings?",
+      "answer": 2.5,
+      "display_answer": "2.5 cups",
+      "unit": "cups",
+      "explanation": "Divide 7/4 cup by 7 to get the amount per serving; multiply by 10 to get 2.5 cups."
+    },
+    {
+      "id": "ADM7U4-051",
+      "topic": "Find the original (increase)",
+      "difficulty": "hard",
+      "prompt": "After a 25% increase, a count is 100 cards. What was the original count?",
+      "answer": 80.0,
+      "display_answer": "80 cards",
+      "unit": "cards",
+      "explanation": "100 is 125% of the original. Divide 100 by 1.25 to get 80."
+    },
+    {
+      "id": "ADM7U4-052",
+      "topic": "Find the original (increase)",
+      "difficulty": "hard",
+      "prompt": "After a 50% increase, a count is 90 minutes. What was the original count?",
+      "answer": 60.0,
+      "display_answer": "60 minutes",
+      "unit": "minutes",
+      "explanation": "90 is 150% of the original. Divide 90 by 1.5 to get 60."
+    },
+    {
+      "id": "ADM7U4-053",
+      "topic": "Find the original (increase)",
+      "difficulty": "hard",
+      "prompt": "After a 15% increase, a count is 138 points. What was the original count?",
+      "answer": 120.0,
+      "display_answer": "120 points",
+      "unit": "points",
+      "explanation": "138 is 115% of the original. Divide 138 by 1.15 to get 120."
+    },
+    {
+      "id": "ADM7U4-054",
+      "topic": "Find the original (increase)",
+      "difficulty": "hard",
+      "prompt": "After a 10% increase, a count is 220 miles. What was the original count?",
+      "answer": 200.0,
+      "display_answer": "200 miles",
+      "unit": "miles",
+      "explanation": "220 is 110% of the original. Divide 220 by 1.1 to get 200."
+    },
+    {
+      "id": "ADM7U4-055",
+      "topic": "Find the original (increase)",
+      "difficulty": "hard",
+      "prompt": "After a 25% increase, a count is 80 pages. What was the original count?",
+      "answer": 64.0,
+      "display_answer": "64 pages",
+      "unit": "pages",
+      "explanation": "80 is 125% of the original. Divide 80 by 1.25 to get 64."
+    },
+    {
+      "id": "ADM7U4-056",
+      "topic": "Find the original (increase)",
+      "difficulty": "hard",
+      "prompt": "After a 20% increase, a count is 180 dollars. What was the original count?",
+      "answer": 150.0,
+      "display_answer": "150 dollars",
+      "unit": "dollars",
+      "explanation": "180 is 120% of the original. Divide 180 by 1.2 to get 150."
+    },
+    {
+      "id": "ADM7U4-057",
+      "topic": "Find the original (increase)",
+      "difficulty": "hard",
+      "prompt": "After a 75% increase, a count is 70 seeds. What was the original count?",
+      "answer": 40.0,
+      "display_answer": "40 seeds",
+      "unit": "seeds",
+      "explanation": "70 is 175% of the original. Divide 70 by 1.75 to get 40."
+    },
+    {
+      "id": "ADM7U4-058",
+      "topic": "Find the original (increase)",
+      "difficulty": "hard",
+      "prompt": "After a 12.5% increase, a count is 108 grams. What was the original count?",
+      "answer": 96.0,
+      "display_answer": "96 grams",
+      "unit": "grams",
+      "explanation": "108 is 112.5% of the original. Divide 108 by 1.12 to get 96."
+    },
+    {
+      "id": "ADM7U4-059",
+      "topic": "Find the original (increase)",
+      "difficulty": "hard",
+      "prompt": "After a 8% increase, a count is 270 tickets. What was the original count?",
+      "answer": 250.0,
+      "display_answer": "250 tickets",
+      "unit": "tickets",
+      "explanation": "270 is 108% of the original. Divide 270 by 1.08 to get 250."
+    },
+    {
+      "id": "ADM7U4-060",
+      "topic": "Find the original (increase)",
+      "difficulty": "hard",
+      "prompt": "After a 50% increase, a count is 108 students. What was the original count?",
+      "answer": 72.0,
+      "display_answer": "72 students",
+      "unit": "students",
+      "explanation": "108 is 150% of the original. Divide 108 by 1.5 to get 72."
+    },
+    {
+      "id": "ADM7U4-061",
+      "topic": "Find the original (decrease)",
+      "difficulty": "hard",
+      "prompt": "After a 25% decrease, a quantity is 60 cards. What was the original quantity?",
+      "answer": 80.0,
+      "display_answer": "80 cards",
+      "unit": "cards",
+      "explanation": "60 is 75% of the original. Divide by 0.75 to get 80."
+    },
+    {
+      "id": "ADM7U4-062",
+      "topic": "Find the original (decrease)",
+      "difficulty": "hard",
+      "prompt": "After a 10% decrease, a quantity is 54 minutes. What was the original quantity?",
+      "answer": 60.0,
+      "display_answer": "60 minutes",
+      "unit": "minutes",
+      "explanation": "54 is 90% of the original. Divide by 0.9 to get 60."
+    },
+    {
+      "id": "ADM7U4-063",
+      "topic": "Find the original (decrease)",
+      "difficulty": "hard",
+      "prompt": "After a 40% decrease, a quantity is 72 points. What was the original quantity?",
+      "answer": 120.0,
+      "display_answer": "120 points",
+      "unit": "points",
+      "explanation": "72 is 60% of the original. Divide by 0.6 to get 120."
+    },
+    {
+      "id": "ADM7U4-064",
+      "topic": "Find the original (decrease)",
+      "difficulty": "hard",
+      "prompt": "After a 15% decrease, a quantity is 170 miles. What was the original quantity?",
+      "answer": 200.0,
+      "display_answer": "200 miles",
+      "unit": "miles",
+      "explanation": "170 is 85% of the original. Divide by 0.85 to get 200."
+    },
+    {
+      "id": "ADM7U4-065",
+      "topic": "Find the original (decrease)",
+      "difficulty": "hard",
+      "prompt": "After a 50% decrease, a quantity is 32 pages. What was the original quantity?",
+      "answer": 64.0,
+      "display_answer": "64 pages",
+      "unit": "pages",
+      "explanation": "32 is 50% of the original. Divide by 0.5 to get 64."
+    },
+    {
+      "id": "ADM7U4-066",
+      "topic": "Find the original (decrease)",
+      "difficulty": "hard",
+      "prompt": "After a 20% decrease, a quantity is 120 dollars. What was the original quantity?",
+      "answer": 150.0,
+      "display_answer": "150 dollars",
+      "unit": "dollars",
+      "explanation": "120 is 80% of the original. Divide by 0.8 to get 150."
+    },
+    {
+      "id": "ADM7U4-067",
+      "topic": "Find the original (decrease)",
+      "difficulty": "hard",
+      "prompt": "After a 25% decrease, a quantity is 30 seeds. What was the original quantity?",
+      "answer": 40.0,
+      "display_answer": "40 seeds",
+      "unit": "seeds",
+      "explanation": "30 is 75% of the original. Divide by 0.75 to get 40."
+    },
+    {
+      "id": "ADM7U4-068",
+      "topic": "Find the original (decrease)",
+      "difficulty": "hard",
+      "prompt": "After a 12.5% decrease, a quantity is 84 grams. What was the original quantity?",
+      "answer": 96.0,
+      "display_answer": "96 grams",
+      "unit": "grams",
+      "explanation": "84 is 87.5% of the original. Divide by 0.88 to get 96."
+    },
+    {
+      "id": "ADM7U4-069",
+      "topic": "Find the original (decrease)",
+      "difficulty": "hard",
+      "prompt": "After a 8% decrease, a quantity is 230 tickets. What was the original quantity?",
+      "answer": 250.0,
+      "display_answer": "250 tickets",
+      "unit": "tickets",
+      "explanation": "230 is 92% of the original. Divide by 0.92 to get 250."
+    },
+    {
+      "id": "ADM7U4-070",
+      "topic": "Find the original (decrease)",
+      "difficulty": "hard",
+      "prompt": "After a 50% decrease, a quantity is 36 students. What was the original quantity?",
+      "answer": 72.0,
+      "display_answer": "72 students",
+      "unit": "students",
+      "explanation": "36 is 50% of the original. Divide by 0.5 to get 72."
+    },
+    {
+      "id": "ADM7U4-071",
+      "topic": "Percent change from two values",
+      "difficulty": "medium",
+      "prompt": "A value changes from 40 to 50 dollars. What is the percent increase?",
+      "answer": 25.0,
+      "display_answer": "25 %",
+      "unit": "%",
+      "explanation": "The increase is 10. Divide by the original 40 and multiply by 100: 25%."
+    },
+    {
+      "id": "ADM7U4-072",
+      "topic": "Percent change from two values",
+      "difficulty": "medium",
+      "prompt": "A value changes from 60 to 72 pages. What is the percent increase?",
+      "answer": 20.0,
+      "display_answer": "20 %",
+      "unit": "%",
+      "explanation": "The increase is 12. Divide by the original 60 and multiply by 100: 20%."
+    },
+    {
+      "id": "ADM7U4-073",
+      "topic": "Percent change from two values",
+      "difficulty": "medium",
+      "prompt": "A value changes from 80 to 100 visitors. What is the percent increase?",
+      "answer": 25.0,
+      "display_answer": "25 %",
+      "unit": "%",
+      "explanation": "The increase is 20. Divide by the original 80 and multiply by 100: 25%."
+    },
+    {
+      "id": "ADM7U4-074",
+      "topic": "Percent change from two values",
+      "difficulty": "medium",
+      "prompt": "A value changes from 50 to 65 points. What is the percent increase?",
+      "answer": 30.0,
+      "display_answer": "30 %",
+      "unit": "%",
+      "explanation": "The increase is 15. Divide by the original 50 and multiply by 100: 30%."
+    },
+    {
+      "id": "ADM7U4-075",
+      "topic": "Percent change from two values",
+      "difficulty": "medium",
+      "prompt": "A value changes from 120 to 138 meters. What is the percent increase?",
+      "answer": 15.0,
+      "display_answer": "15 %",
+      "unit": "%",
+      "explanation": "The increase is 18. Divide by the original 120 and multiply by 100: 15%."
+    },
+    {
+      "id": "ADM7U4-076",
+      "topic": "Percent change from two values",
+      "difficulty": "medium",
+      "prompt": "A value changes from 32 to 40 tickets. What is the percent increase?",
+      "answer": 25.0,
+      "display_answer": "25 %",
+      "unit": "%",
+      "explanation": "The increase is 8. Divide by the original 32 and multiply by 100: 25%."
+    },
+    {
+      "id": "ADM7U4-077",
+      "topic": "Percent change from two values",
+      "difficulty": "medium",
+      "prompt": "A value changes from 75 to 90 seeds. What is the percent increase?",
+      "answer": 20.0,
+      "display_answer": "20 %",
+      "unit": "%",
+      "explanation": "The increase is 15. Divide by the original 75 and multiply by 100: 20%."
+    },
+    {
+      "id": "ADM7U4-078",
+      "topic": "Percent change from two values",
+      "difficulty": "medium",
+      "prompt": "A value changes from 200 to 210 members. What is the percent increase?",
+      "answer": 5.0,
+      "display_answer": "5 %",
+      "unit": "%",
+      "explanation": "The increase is 10. Divide by the original 200 and multiply by 100: 5%."
+    },
+    {
+      "id": "ADM7U4-079",
+      "topic": "Percent change from two values",
+      "difficulty": "medium",
+      "prompt": "A value changes from 64 to 80 photos. What is the percent increase?",
+      "answer": 25.0,
+      "display_answer": "25 %",
+      "unit": "%",
+      "explanation": "The increase is 16. Divide by the original 64 and multiply by 100: 25%."
+    },
+    {
+      "id": "ADM7U4-080",
+      "topic": "Percent change from two values",
+      "difficulty": "medium",
+      "prompt": "A value changes from 90 to 108 minutes. What is the percent increase?",
+      "answer": 20.0,
+      "display_answer": "20 %",
+      "unit": "%",
+      "explanation": "The increase is 18. Divide by the original 90 and multiply by 100: 20%."
+    },
+    {
+      "id": "ADM7U4-081",
+      "topic": "Discount",
+      "difficulty": "medium",
+      "prompt": "A notebook set costs $40 before a 15% discount. What is the price after the discount, before tax?",
+      "answer": 34.0,
+      "display_answer": "34 dollars",
+      "unit": "dollars",
+      "explanation": "Pay 85% of $40: 40 × 0.85 = $34."
+    },
+    {
+      "id": "ADM7U4-082",
+      "topic": "Discount",
+      "difficulty": "medium",
+      "prompt": "A lamp costs $80 before a 25% discount. What is the price after the discount, before tax?",
+      "answer": 60.0,
+      "display_answer": "60 dollars",
+      "unit": "dollars",
+      "explanation": "Pay 75% of $80: 80 × 0.75 = $60."
+    },
+    {
+      "id": "ADM7U4-083",
+      "topic": "Discount",
+      "difficulty": "medium",
+      "prompt": "A chair costs $120 before a 30% discount. What is the price after the discount, before tax?",
+      "answer": 84.0,
+      "display_answer": "84 dollars",
+      "unit": "dollars",
+      "explanation": "Pay 70% of $120: 120 × 0.7 = $84."
+    },
+    {
+      "id": "ADM7U4-084",
+      "topic": "Discount",
+      "difficulty": "medium",
+      "prompt": "A backpack costs $64 before a 12.5% discount. What is the price after the discount, before tax?",
+      "answer": 56.0,
+      "display_answer": "56 dollars",
+      "unit": "dollars",
+      "explanation": "Pay 87.5% of $64: 64 × 0.88 = $56."
+    },
+    {
+      "id": "ADM7U4-085",
+      "topic": "Discount",
+      "difficulty": "medium",
+      "prompt": "A jacket costs $50 before a 20% discount. What is the price after the discount, before tax?",
+      "answer": 40.0,
+      "display_answer": "40 dollars",
+      "unit": "dollars",
+      "explanation": "Pay 80% of $50: 50 × 0.8 = $40."
+    },
+    {
+      "id": "ADM7U4-086",
+      "topic": "Discount",
+      "difficulty": "medium",
+      "prompt": "A desk costs $200 before a 35% discount. What is the price after the discount, before tax?",
+      "answer": 130.0,
+      "display_answer": "130 dollars",
+      "unit": "dollars",
+      "explanation": "Pay 65% of $200: 200 × 0.65 = $130."
+    },
+    {
+      "id": "ADM7U4-087",
+      "topic": "Discount",
+      "difficulty": "medium",
+      "prompt": "A book costs $24 before a 25% discount. What is the price after the discount, before tax?",
+      "answer": 18.0,
+      "display_answer": "18 dollars",
+      "unit": "dollars",
+      "explanation": "Pay 75% of $24: 24 × 0.75 = $18."
+    },
+    {
+      "id": "ADM7U4-088",
+      "topic": "Discount",
+      "difficulty": "medium",
+      "prompt": "A headphones costs $96 before a 50% discount. What is the price after the discount, before tax?",
+      "answer": 48.0,
+      "display_answer": "48 dollars",
+      "unit": "dollars",
+      "explanation": "Pay 50% of $96: 96 × 0.5 = $48."
+    },
+    {
+      "id": "ADM7U4-089",
+      "topic": "Discount",
+      "difficulty": "medium",
+      "prompt": "A coat costs $75 before a 10% discount. What is the price after the discount, before tax?",
+      "answer": 67.5,
+      "display_answer": "67.5 dollars",
+      "unit": "dollars",
+      "explanation": "Pay 90% of $75: 75 × 0.9 = $67.5."
+    },
+    {
+      "id": "ADM7U4-090",
+      "topic": "Discount",
+      "difficulty": "medium",
+      "prompt": "A shelf costs $160 before a 40% discount. What is the price after the discount, before tax?",
+      "answer": 96.0,
+      "display_answer": "96 dollars",
+      "unit": "dollars",
+      "explanation": "Pay 60% of $160: 160 × 0.6 = $96."
+    },
+    {
+      "id": "ADM7U4-091",
+      "topic": "Tax or tip",
+      "difficulty": "medium",
+      "prompt": "A meal is $50. Add 8% for tax or tip. What is the total?",
+      "answer": 54.0,
+      "display_answer": "54 dollars",
+      "unit": "dollars",
+      "explanation": "The total is 108% of $50: 50 × 1.08 = $54."
+    },
+    {
+      "id": "ADM7U4-092",
+      "topic": "Tax or tip",
+      "difficulty": "medium",
+      "prompt": "A restaurant bill is $80. Add 15% for tax or tip. What is the total?",
+      "answer": 92.0,
+      "display_answer": "92 dollars",
+      "unit": "dollars",
+      "explanation": "The total is 115% of $80: 80 × 1.15 = $92."
+    },
+    {
+      "id": "ADM7U4-093",
+      "topic": "Tax or tip",
+      "difficulty": "medium",
+      "prompt": "A taxable purchase is $40. Add 10% for tax or tip. What is the total?",
+      "answer": 44.0,
+      "display_answer": "44 dollars",
+      "unit": "dollars",
+      "explanation": "The total is 110% of $40: 40 × 1.1 = $44."
+    },
+    {
+      "id": "ADM7U4-094",
+      "topic": "Tax or tip",
+      "difficulty": "medium",
+      "prompt": "A purchase is $120. Add 6% for tax or tip. What is the total?",
+      "answer": 127.2,
+      "display_answer": "127.2 dollars",
+      "unit": "dollars",
+      "explanation": "The total is 106% of $120: 120 × 1.06 = $127.2."
+    },
+    {
+      "id": "ADM7U4-095",
+      "topic": "Tax or tip",
+      "difficulty": "medium",
+      "prompt": "A meal is $60. Add 18% for tax or tip. What is the total?",
+      "answer": 70.8,
+      "display_answer": "70.8 dollars",
+      "unit": "dollars",
+      "explanation": "The total is 118% of $60: 60 × 1.18 = $70.8."
+    },
+    {
+      "id": "ADM7U4-096",
+      "topic": "Tax or tip",
+      "difficulty": "medium",
+      "prompt": "A taxable purchase is $75. Add 12% for tax or tip. What is the total?",
+      "answer": 84.0,
+      "display_answer": "84 dollars",
+      "unit": "dollars",
+      "explanation": "The total is 112% of $75: 75 × 1.12 = $84."
+    },
+    {
+      "id": "ADM7U4-097",
+      "topic": "Tax or tip",
+      "difficulty": "medium",
+      "prompt": "A purchase is $200. Add 7% for tax or tip. What is the total?",
+      "answer": 214.0,
+      "display_answer": "214 dollars",
+      "unit": "dollars",
+      "explanation": "The total is 107% of $200: 200 × 1.07 = $214."
+    },
+    {
+      "id": "ADM7U4-098",
+      "topic": "Tax or tip",
+      "difficulty": "medium",
+      "prompt": "A meal is $32. Add 25% for tax or tip. What is the total?",
+      "answer": 40.0,
+      "display_answer": "40 dollars",
+      "unit": "dollars",
+      "explanation": "The total is 125% of $32: 32 × 1.25 = $40."
+    },
+    {
+      "id": "ADM7U4-099",
+      "topic": "Tax or tip",
+      "difficulty": "medium",
+      "prompt": "A meal is $90. Add 20% for tax or tip. What is the total?",
+      "answer": 108.0,
+      "display_answer": "108 dollars",
+      "unit": "dollars",
+      "explanation": "The total is 120% of $90: 90 × 1.2 = $108."
+    },
+    {
+      "id": "ADM7U4-100",
+      "topic": "Tax or tip",
+      "difficulty": "medium",
+      "prompt": "A purchase is $150. Add 8% for tax or tip. What is the total?",
+      "answer": 162.0,
+      "display_answer": "162 dollars",
+      "unit": "dollars",
+      "explanation": "The total is 108% of $150: 150 × 1.08 = $162."
+    }
+  ]
+}
