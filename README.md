@@ -10,7 +10,7 @@ For a new repository, upload all files in this package (not the ZIP itself) to t
 
 ## Choose or add a bank
 
-Use the **Question bank** dropdown above **Choose a topic** to switch banks. Your practice progress is stored separately for each bank in this browser on this iPad. The existing 100-question bank uses its original progress storage, so updating the app should keep that progress. Answers and scores are not sent to GitHub or shared with another device.
+Use the **Question bank** dropdown above **Choose a topic** to switch banks. Your practice progress is stored separately for each bank in this browser on this device. The Practice page shows answers checked, first-try accuracy, and a missed-question log with your last wrong answer, the correct answer, and a Practice again button. Wrong answers remain in the log even after a later correct attempt. Reset progress clears counts and the missed log for the selected bank after confirmation. The existing 100-question bank uses its original progress storage, so updating the app should keep that progress. Answers and scores are not sent to GitHub or shared with another device.
 
 To add another bank from the iPad, open **Question bank → Add bank from JSON**, choose a bank file, and name it. You can edit and practice it immediately on that iPad. To make it available on other devices, tap **Export selected bank** and **Export banks.json**, then upload both downloaded files to the GitHub repository root and commit. Each published bank has its own JSON filename and entry in `banks.json`. Tap **Check for updates** on other devices after deployment. Locally edited questions are not published until you export and commit them.
 
