@@ -1,27 +1,21 @@
-# Math Lab · GitHub Pages setup
+# Math Lab · multiple question banks
 
-Math Lab is original Grade 7 practice on proportional relationships and percentages. It is independent of Amplify and IXL. This package contains 100 starter questions. Progress stays in Safari on each iPad.
+Math Lab is a static iPad-friendly practice app. Its starter banks contain 100 original Grade 7 proportional relationships and percentages questions and 15 original Percent Challenge questions. They are independent of Amplify and IXL.
 
-## Publish the app
+## Publish the update to your existing GitHub Pages site
 
-1. Extract `Math-Lab-iPad-App.zip`. The files inside must be uploaded **individually**, not as the ZIP.
-2. Sign in to [GitHub](https://github.com). Click **+ → New repository**. Name it `math-lab`, select **Public** (required for GitHub Free Pages), and choose **Add a README file** so GitHub creates the `main` branch. Click **Create repository**.
-3. In the repository choose **Add file → Upload files**. Upload these six files from the extracted ZIP **at the repository root**: `index.html`, `bank.json`, `sw.js`, `manifest.webmanifest`, `icon-192.png`, and `icon-512.png`. You may upload this README too. Commit the changes. Do not upload the ZIP as the website.
-4. Open **Settings → Pages**. Under **Build and deployment**, select **Deploy from a branch**, branch **main**, folder **/(root)**, then **Save**. Return to **Settings → Pages** for the published HTTPS URL after deployment.
-5. Open the published URL in Safari on your iPad Air. Tap **Share → Add to Home Screen**. Open Math Lab from the Home Screen. After a first successful visit, the app shell and built-in starter bank can work offline. Updating from GitHub requires internet.
+In your `steventkyen/math-lab` repository, upload these four files from this package to the **same root folder** as your existing `index.html`: `index.html`, `sw.js`, `banks.json`, and `bank-percent-challenge.json`. Replace the first two existing files and commit all four. Keep your existing `bank.json`, `manifest.webmanifest`, and icons. The new `banks.json` lists both bank files. Open the site in Safari after GitHub Pages deploys, then reopen your Home Screen app. The new service worker uses version `math-lab-github-v6`.
 
-If you used the suggested repository name, the URL is usually `https://YOUR-USERNAME.github.io/math-lab/`, but use the exact URL GitHub shows under Pages. The repository files and bank are public; do not put student names or private data in the question bank.
+For a new repository, upload all files in this package (not the ZIP itself) to the root and publish GitHub Pages from the `main` branch and `/(root)`.
 
-## Update the bank
+## Choose or add a bank
 
-In Math Lab open **Question bank**, edit or add questions, then tap **Export bank.json**. Save the downloaded file. In your GitHub repository, upload that `bank.json` to the root to replace the earlier one and commit. If the web upload does not replace the existing file, open the existing `bank.json`, click the pencil icon, replace its text with the exported JSON, and commit. On the iPad, open Math Lab and tap **Question bank → Check for updates** to load the published version. The app also checks on launch if you have no unsynced local edits.
+Use the **Question bank** dropdown above **Choose a topic** to switch banks. Your practice progress is stored separately for each bank in this browser on this iPad. The existing 100-question bank uses its original progress storage, so updating the app should keep that progress. Answers and scores are not sent to GitHub or shared with another device.
 
-You may instead edit `bank.json` directly in GitHub's web editor: open the file, click the pencil icon, edit, and commit. Keep valid JSON. The app checks its schema before using an update; an invalid file leaves the previous bank on that iPad.
+To add another bank from the iPad, open **Question bank → Add bank from JSON**, choose a bank file, and name it. You can edit and practice it immediately on that iPad. To make it available on other devices, tap **Export selected bank** and **Export banks.json**, then upload both downloaded files to the GitHub repository root and commit. Each published bank has its own JSON filename and entry in `banks.json`. Tap **Check for updates** on other devices after deployment. Locally edited questions are not published until you export and commit them.
 
-Changes made inside Math Lab stay on the current iPad until you export and commit them to GitHub. Exporting alone does not publish them. **Check for updates** warns before discarding local edits. Clearing Safari website data clears local edits and practice progress.
+To update questions in an existing bank, select it, edit questions, tap **Export selected bank**, and replace that bank's JSON file in the repository. If a browser upload does not replace the file, use GitHub's file editor to replace its contents and commit. The app checks the published bank on launch when there are no local edits. **Check for updates** warns before replacing local edits.
 
-## Bank format
+A bank JSON file needs an object with a nonempty `questions` array. Each question requires a unique string `id`, string `topic`, string `prompt`, numeric `answer`, and string `explanation`; optional `unit` and `display_answer` control display. The app accepts decimal and fractional answers within 0.011. A catalog entry in `banks.json` has an `id`, display `title`, and root-level JSON `file`. Avoid student names and personal information: GitHub Pages publishes these files publicly.
 
-The top-level JSON object has a `questions` array. Each item requires a unique string `id`, string `topic`, string `prompt`, numeric `answer`, and string `explanation`. Optional `unit`, `difficulty`, and `display_answer` improve display. Answers accept decimals and fractions, with a 0.011 numeric tolerance. Keep the published filename exactly `bank.json`.
-
-This app is a static site: it does not require a server, paid hosting, GitHub token in the browser, or a separate Google Drive connection. It does not send student answers or scores to GitHub, and progress does not sync across iPads.
+The first bank is embedded in the app so it can open offline before the external JSON files load. Other banks work offline on a device after they have been opened successfully at least once; their content is then stored in that browser. Clearing Safari site data removes local edits and progress.

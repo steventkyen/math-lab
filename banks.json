@@ -1,0 +1,14 @@
+{
+  "banks": [
+    {
+      "id": "grade7-unit4",
+      "title": "Grade 7 • Proportional Relationships and Percentages",
+      "file": "bank.json"
+    },
+    {
+      "id": "grade7-percent-challenge",
+      "title": "Grade 7 • Percent Challenge",
+      "file": "bank-percent-challenge.json"
+    }
+  ]
+}

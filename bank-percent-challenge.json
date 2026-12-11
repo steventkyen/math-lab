@@ -1,0 +1,157 @@
+{
+  "schema_version": 1,
+  "title": "Grade 7 • Percent Challenge",
+  "alignment_note": "Original Grade 7 percent and proportional relationship practice; no questions copied from Amplify or IXL.",
+  "questions": [
+    {
+      "id": "CHALLENGE-001",
+      "topic": "Percent of a quantity",
+      "difficulty": "medium",
+      "prompt": "What is 18% of 250 points?",
+      "answer": 45,
+      "display_answer": "45 points",
+      "unit": "points",
+      "explanation": "Multiply 250 by 0.18 to get 45 points."
+    },
+    {
+      "id": "CHALLENGE-002",
+      "topic": "Percent decrease",
+      "difficulty": "medium",
+      "prompt": "A club has 135 members, then membership decreases by 40%. How many remain?",
+      "answer": 81,
+      "display_answer": "81 members",
+      "unit": "members",
+      "explanation": "60% remain. 0.60 × 135 = 81."
+    },
+    {
+      "id": "CHALLENGE-003",
+      "topic": "Percent increase",
+      "difficulty": "medium",
+      "prompt": "A garden has 72 plants. It grows by 25%. How many plants are there now?",
+      "answer": 90,
+      "display_answer": "90 plants",
+      "unit": "plants",
+      "explanation": "125% of 72 is 1.25 × 72 = 90."
+    },
+    {
+      "id": "CHALLENGE-004",
+      "topic": "Original price",
+      "difficulty": "medium",
+      "prompt": "A game costs $68 after a 15% discount. What was its original price?",
+      "answer": 80,
+      "display_answer": "80 dollars",
+      "unit": "dollars",
+      "explanation": "$68 is 85% of the original, so 68 ÷ 0.85 = $80."
+    },
+    {
+      "id": "CHALLENGE-005",
+      "topic": "Tax and tip",
+      "difficulty": "medium",
+      "prompt": "A purchase costs $75 before 8% tax. What is the total?",
+      "answer": 81,
+      "display_answer": "81 dollars",
+      "unit": "dollars",
+      "explanation": "Multiply 75 by 1.08 to get $81."
+    },
+    {
+      "id": "CHALLENGE-006",
+      "topic": "Successive percent changes",
+      "difficulty": "medium",
+      "prompt": "A value of 50 increases by 20%, then decreases by 20%. What is the final value?",
+      "answer": 48,
+      "display_answer": "48",
+      "unit": "",
+      "explanation": "50 × 1.20 × 0.80 = 48. The changes use different starting amounts."
+    },
+    {
+      "id": "CHALLENGE-007",
+      "topic": "Percent change from values",
+      "difficulty": "medium",
+      "prompt": "A count rises from 90 to 108. What is the percent increase?",
+      "answer": 20,
+      "display_answer": "20 %",
+      "unit": "%",
+      "explanation": "The increase is 18. Divide 18 by the original 90 to get 0.20, or 20%."
+    },
+    {
+      "id": "CHALLENGE-008",
+      "topic": "Percent change from values",
+      "difficulty": "medium",
+      "prompt": "A price falls from $140 to $119. What is the percent decrease?",
+      "answer": 15,
+      "display_answer": "15 %",
+      "unit": "%",
+      "explanation": "The decrease is $21. Divide 21 by 140 to get 0.15, or 15%."
+    },
+    {
+      "id": "CHALLENGE-009",
+      "topic": "Find the whole",
+      "difficulty": "medium",
+      "prompt": "42 is 35% of what number?",
+      "answer": 120,
+      "display_answer": "120",
+      "unit": "",
+      "explanation": "Divide 42 by 0.35 to get 120."
+    },
+    {
+      "id": "CHALLENGE-010",
+      "topic": "Fractional proportional quantities",
+      "difficulty": "medium",
+      "prompt": "A recipe uses 3/4 cup of milk for 5 servings. How many cups are needed for 12 servings?",
+      "answer": 1.8,
+      "display_answer": "1.8 cups",
+      "unit": "cups",
+      "explanation": "Each serving needs 0.75 ÷ 5 = 0.15 cup. For 12 servings, 12 × 0.15 = 1.8 cups."
+    },
+    {
+      "id": "CHALLENGE-011",
+      "topic": "Find the whole",
+      "difficulty": "medium",
+      "prompt": "30% of a number is 54. What is the number?",
+      "answer": 180,
+      "display_answer": "180",
+      "unit": "",
+      "explanation": "Divide 54 by 0.30 to get 180."
+    },
+    {
+      "id": "CHALLENGE-012",
+      "topic": "Percent increase",
+      "difficulty": "medium",
+      "prompt": "A 64-meter route is extended by 12.5%. What is its new length?",
+      "answer": 72,
+      "display_answer": "72 meters",
+      "unit": "meters",
+      "explanation": "12.5% is one eighth; one eighth of 64 is 8. Add 8 to 64 to get 72 meters."
+    },
+    {
+      "id": "CHALLENGE-013",
+      "topic": "Percent of a quantity",
+      "difficulty": "medium",
+      "prompt": "What is 150% of 24?",
+      "answer": 36,
+      "display_answer": "36",
+      "unit": "",
+      "explanation": "150% is 1.5, and 1.5 × 24 = 36."
+    },
+    {
+      "id": "CHALLENGE-014",
+      "topic": "Find the original (decrease)",
+      "difficulty": "medium",
+      "prompt": "After a 15% decrease, a count is 51. What was the original count?",
+      "answer": 60,
+      "display_answer": "60",
+      "unit": "",
+      "explanation": "51 is 85% of the original. 51 ÷ 0.85 = 60."
+    },
+    {
+      "id": "CHALLENGE-015",
+      "topic": "Double number line",
+      "difficulty": "medium",
+      "prompt": "On a double number line, 30 meters aligns with 75%. How many meters align with 100%?",
+      "answer": 40,
+      "display_answer": "40 meters",
+      "unit": "meters",
+      "explanation": "30 ÷ 0.75 = 40 meters. The whole amount aligns with 100%."
+    }
+  ]
+}
